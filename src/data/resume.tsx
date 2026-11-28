@@ -11,7 +11,7 @@ export const DATA = {
   description:
     "I build system software to train and serve AI, and enjoy attacking software and AI.",
   summary:
-  `I write systems software, and for the last few years the system has been AI. At [Polymath](https://polymathlabs.ai) I build RL environments that find where coding agents fail, and run the LLM inference platform (vLLM, Ray, LiteLLM) used to train and evaluate them. I added in-memory video support to [Hugging Face Transformers](https://github.com/huggingface/transformers/pull/39494) and built screen-capture and input-injection subsystems for computer-use agents.
+  `I write systems software, and for the last few years the system has been AI. At [Polymath](https://polymathlabs.ai) I build RL environments that find where coding agents fail. I built an LLM inference platform (vLLM, Ray, LiteLLM) used to train and evaluate frontier coding agents on inference engineering tasks. I also added in-memory video support to [Hugging Face Transformers](https://github.com/huggingface/transformers/pull/39494) and built screen-capture and input-injection subsystems for computer-use agents.
 
   The habit of working one layer below the API is older than that. At Samsung Research I designed a Bluetooth Low Energy transport protocol and over-the-air updates for smartwatches. At Syracuse University I fuzzed Wi-Fi/Bluetooth firmware under QEMU, emulated software-defined networks, attacked VPN tunnels and the Linux networking stack, and researched IoT and LLM security, with papers at IEEE CNS and SecDev and a poster at USENIX Security.
 
