@@ -13,7 +13,7 @@ import { DATA } from "@/data/resume";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
 import { useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Download, Menu, X } from "lucide-react";
 
 export default function Navbar() {
   const [isMobileNavOpen, setIsMobileNavOpen] = useState(false);
@@ -64,6 +64,15 @@ export default function Navbar() {
                   <span className="font-medium">{name}</span>
                 </Link>
               ))}
+            <a
+              href={DATA.resumeUrl}
+              download
+              onClick={() => setIsMobileNavOpen(false)}
+              className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-accent hover:text-accent-foreground transition-colors"
+            >
+              <Download className="size-5" />
+              <span className="font-medium">Resume</span>
+            </a>
             <div className="px-4 py-3">
               <ModeToggle />
             </div>
@@ -113,6 +122,23 @@ export default function Navbar() {
                 </Tooltip>
               </DockIcon>
             ))}
+          <DockIcon>
+            <Tooltip>
+              <TooltipTrigger asChild>
+                <a
+                  href={DATA.resumeUrl}
+                  download
+                  className="h-20 w-40 flex flex-col items-center justify-center gap-2 px-3 rounded-lg hover:bg-accent hover:text-accent-foreground transition-colors"
+                >
+                  <Download className="size-6" />
+                  <span className="text-xs font-medium text-center leading-relaxed whitespace-normal break-words">Resume</span>
+                </a>
+              </TooltipTrigger>
+              <TooltipContent>
+                <p>Download Resume</p>
+              </TooltipContent>
+            </Tooltip>
+          </DockIcon>
           <Separator orientation="vertical" className="h-full py-2" />
           <DockIcon>
             <Tooltip>

@@ -18,6 +18,7 @@ export const DATA = {
   I'm most useful where the model meets the machine: the infrastructure that trains and serves it, and the tests and attacks that find where it breaks.`,
   avatarUrl: "https://s3.us-west-2.amazonaws.com/portfolio.ajawad/portrait.jpg?v=2",
   bibfile: "/ref.bib",
+  resumeUrl: "/resume.pdf",
   skills: [], //take skills from skillmap.tsx
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
